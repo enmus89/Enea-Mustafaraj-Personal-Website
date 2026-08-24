@@ -1,8 +1,8 @@
 export const education = [
   {
-    period: "2019 - 2024",
-    title: "PhD, Computer Science",
-    place: "Example University",
+    period: "2016 - 2013",
+    title: "PhD in Civil Engineering",
+    place: "Epoka University",
     href: "https://example.com/",
     detail: "Dissertation on reliable computational systems for research workflows."
   },
